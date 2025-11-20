@@ -14,7 +14,7 @@ import os
 # Page configuration
 # ------------------------------------------------------------
 st.set_page_config(
-    page_title="Water Safety Monitor",
+    page_title="Water Safety Monitor check check",
     page_icon="💧",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -619,3 +619,4 @@ st.markdown(
 """,
     unsafe_allow_html=True,
 )
+
