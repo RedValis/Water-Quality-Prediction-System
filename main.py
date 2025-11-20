@@ -345,7 +345,7 @@ def risk_gauge(risk_score, risk_level):
 # Header
 # ------------------------------------------------------------
 st.markdown('<h1 class="main-header">💧 Water Safety Monitor check check</h1>', unsafe_allow_html=True)
-st.markdown('<div class="subheader">Real-time water contamination risk assessment based on environmental conditions</div>', unsafe_allow_html=True)
+st.markdown('<div class="subheader">Real-time water contamination risk assessment based on environmental conditions check check</div>', unsafe_allow_html=True)
 
 # ------------------------------------------------------------
 # Sidebar
@@ -619,5 +619,6 @@ st.markdown(
 """,
     unsafe_allow_html=True,
 )
+
 
 
